@@ -6,7 +6,7 @@
 - Hook the runtime
 - Call or modify the function
 
-# MVC Design Patter
+# MVC Design Pattern
 
 - Model (Data)
 - View  (UI)
