@@ -22,7 +22,7 @@ If isAuthenticated = true then the UIViewController causes the view to update wi
 
 # UIApplicationMain 
 
-![1551379376250](C:\Users\craig\AppData\Roaming\Typora\typora-user-images\1551379376250.png)
+![App Launch Sequence on iOS 4](ios-4-app-launch-flow.png)
 
 # AppDelegate
 
