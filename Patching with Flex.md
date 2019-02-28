@@ -10,24 +10,23 @@
 
 ![1551372553108](1551372553108.png)
 
-![1551372282454](C:\Users\craig\AppData\Roaming\Typora\typora-user-images\1551372282454.png)
+![1551372590096](1551372590096.png)
 
 Wait for the app to become processed:
 
-
-
-![1551372299259](C:\Users\craig\AppData\Roaming\Typora\typora-user-images\1551372299259.png)
+![1551372609002](1551372609002.png)
 
 Search for class to hook:
 
-![1551372317428](C:\Users\craig\AppData\Roaming\Typora\typora-user-images\1551372317428.png)
+![1551372619433](1551372619433.png)
 
 Modify method return value:
 
-![1551372333481](C:\Users\craig\AppData\Roaming\Typora\typora-user-images\1551372333481.png)
+![1551372629013](1551372629013.png)
 
-![1551372339536](C:\Users\craig\AppData\Roaming\Typora\typora-user-images\1551372339536.png)
+![1551372635827](1551372635827.png)
 
 Ensure patch is enabled:
 
-![1551372353982](C:\Users\craig\AppData\Roaming\Typora\typora-user-images\1551372353982.png)
+![1551372643386](1551372643386.png)
+
